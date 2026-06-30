@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0297/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5c0297/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大丹記
+  date: '2015-08-29 00:55:42.217400'
+  source:
+    repository: kanripo
+    path: KR5c0297
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0297_000-HFL.yaml, hash: 'sha256:74afeba2fbf4da76fd8331c610ecbeed1afa7e315e5d51f01f33217d4104a3e7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0297_000-HFL.markers.yaml, hash: 'sha256:457e5e41c114ed1fc3c892425a80d70916e9f40d4d0425bb0ed47da6a1a0326f'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0297_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 1742
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:f064eb21f8398e83936a6728a89faeeef540c31637ccdb86295c583e5d16568e
